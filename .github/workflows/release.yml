@@ -926,7 +926,7 @@ jobs:
         with:
           gradle-version: '9.9.1'
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519  # v2.90.5
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83  # v2.90.11
         with:
           tool: cargo-ndk@4.1.2
 
@@ -1213,7 +1213,7 @@ jobs:
           rustup toolchain install "$channel" --profile minimal --target "$(IFS=,; echo "${targets[*]}")"
           rustup default "$channel"
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519  # v2.90.5
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83  # v2.90.11
         if: matrix.name == 'android'
         with:
           tool: cargo-ndk@4.1.2
